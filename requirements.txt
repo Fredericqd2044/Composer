@@ -1,0 +1,5 @@
+disband>=0.2.0
+python-dotenv>=1.0
+muscriptor==0.4.0
+playwright==1.65.3   # Stage 3 PoC; also run: python -m playwright install chromium
+pypdf>=7
